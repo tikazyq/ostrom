@@ -2,6 +2,8 @@
 
 # ostrom
 
+> Canonical repository: [onsager-ai/ostrom](https://github.com/onsager-ai/ostrom). This public repository is a personal fork mirror; use the canonical repository for the current project source.
+
 A super agent for one operator. GitHub events come in, and a Router decides what is work. Each
 piece of accepted work runs in its own background Worker, a native Claude Code or Codex session in
 its own worktree. Follow-up discussion goes straight to the Worker that owns the thread, and a
